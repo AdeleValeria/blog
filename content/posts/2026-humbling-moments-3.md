@@ -14,7 +14,7 @@ Funny enough, just last week, my church's sermon was about the fruit of failure,
 
 ![alt text](/images/failures.jpeg)
 
-Also funny because, just earlier this month, <a href="https://adelevaleria.com/posts/peter-and-judas-two-responses-to-sin/">I wrote about how Judas could have turned to Jesus after betraying Him and received His mercy, because no sin is too great for God to forgive.<a/> And here I was, trembling at the thought of putting into practice what I had written.
+Also funny because, just earlier this month, <a href="https://adelevaleria.com/posts/peter-and-judas-two-responses-to-sin/">I wrote about how Judas could have turned to Jesus after betraying Him and received His mercy, because no sin is too great for God to forgive.</a> And here I was, trembling at the thought of putting into practice what I had written.
 
 I was scared. I felt the guilt consuming me. I was too ashamed to acknowledge what I had done. I was trying to hide from God, but thankfully, I managed to drag myself to church today. And unlike the worship songs we typically sing on Sundays, the hymn "Before the Throne of God Above" was included in the setlist. Its lyrics really spoke to me:
 
