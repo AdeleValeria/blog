@@ -10,7 +10,7 @@ toc: false
 
 I committed a sin during my trip to Baltimore. And today is Sunday, the day for corporate worship at church. What I had done left me feeling ashamed to come before God, to the point that I was contemplating whether I should even go to church today. The enemy was accusing me relentlessly.
 
-Funny enough, just last week, my church's sermon was about the fruit of failure, and I had written in all caps: "DON'T WASTE YOUR FAILURE." And here I was, faced with the very choice I had written about: to own my mistake and process it, or simply walk away from it and waste the opportunity for genuine growth.
+Funny enough, just last week, my church's sermon was about the fruit of failure, and I had written in all caps: "DON'T WASTE YOUR FAILURE." And here I was, faced with the very choice I had written about: to own my mistake and process it, or simply walk away from it and waste the opportunity for growth.
 
 ![alt text](/images/failures.jpeg)
 
@@ -31,14 +31,15 @@ I was scared. I felt the guilt consuming me. I was too ashamed to acknowledge wh
 
 And that was exactly the reminder I needed. At the end of the sermon, the pastor encouraged us to confess our sins. I walked to the front and confessed mine to one of the prayer team members. When I got home, I also texted an apology to my friend.
 
-Well, I guess when I pray for God to continue humbling me, I should not be surprised when He gives me opportunities to confront my own failures and ask for forgiveness. I suppose this would be humbling moment #3 for 2026.
-
-This year, God has been making me increasingly aware of just how much I need His mercy and grace. I am grateful that, through Christ, I can come before Him even in my sin and receive His forgiveness. And I am grateful to my friend for graciously forgiving me, too.
+This certainly would be humbling moment #3 for 2026. Over the course of this year, God has been making me increasingly aware of just how much I need His mercy and grace. I am grateful that, through Christ, I can always come before God, confess my sins, and receive His forgiveness. I am also deeply grateful to my friend for graciously forgiving me.
 
 ![alt text](/images/forgive.png)
 
-And here were the songs I had on repeat while wrestling with my sin:
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/05UOGC1EznvuF7w1F2jbmP?utm_source=generator&si=05947436c06f4144" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+**1 John 1:9**
+> If we confess our sins, he is faithful and just to forgive us our sins and to cleanse us from all unrighteousness.
 
-<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/7dUAkl4b4XEZHJBZS7hy1Z?utm_source=generator&si=527cfb9c5c72453a" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+**Hebrews 4:14-16**
+> Since then we have a great high priest who has passed through the heavens, Jesus, the Son of God, let us hold fast our confession. For we do not have a high priest who is unable to sympathize with our weaknesses, but one who in every respect has been tempted as we are, yet without sin. Let us then with confidence draw near to the throne of grace, that we may receive mercy and find grace to help in time of need.
+
+<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/05UOGC1EznvuF7w1F2jbmP?utm_source=generator&si=05947436c06f4144" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
 
