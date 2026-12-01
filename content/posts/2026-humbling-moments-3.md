@@ -1,5 +1,5 @@
 ---
-title: "2026 Humbling Moments 3"
+title: "2026's Humbling Moments #3"
 date: 2026-12-29T03:09:02-05:00
 summary: ""
 tags: []
