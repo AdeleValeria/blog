@@ -24,6 +24,6 @@ I honestly had never experienced a physical manifestation like this before, not 
 
 I mean, we had never really discussed topics commonly associated with more charismatic expressions of faith, such as prophecy, words of knowledge, and so on. And so, I was completely caught off guard. I was not anticipating anything like this. I simply intended to ask my friends to join me in prayer, and found myself experiencing something so overwhelming that I could hardly put into words.
 
-I am grateful that I allowed myself to be vulnerable enough to ask for prayer. That probably carries more weight for me personally than the whole "Holy Spirit struck me" experience itself. After all, I feel that sharing in one another's griefs and burdens is part of what edifies us as the body of Christ. I hope that, in sharing mine, I also gave my friends an opportunity to experience that mutual encouragement.
+I am grateful that I allowed myself to be vulnerable enough to ask for prayer. That probably carries more weight for me personally than the whole "Holy Spirit struck me" experience itself. After all, I am reminded of how important it is for us to build one another up, and how sharing in one another’s griefs and burdens is part of what edifies us as the body of Christ. I hope that, in sharing mine, I also gave my friends an opportunity to experience that mutual encouragement.
 
 That said, I had indeed been praying for a fresh encounter with God, and I am humbled that, by His grace, He allowed me to experience that in the midst of our small group prayer time. 
