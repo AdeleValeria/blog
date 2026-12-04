@@ -16,7 +16,7 @@ But then I was reminded that asking for prayer takes humility, and I thought per
 
 I shared with them that I had chosen not to celebrate my birthday yesterday because I felt called into a season of grieving. Rather than simply having them pray for me, I wanted to invite them to join me in praying over the things that had been weighing heavily on my heart.
 
-As my small group friends began laying hands on me, I started praying. I began by thanking God for the community of believers He had blessed me with. I recalled Mark 10:29–30 and how faithfully God had provided me with brothers and sisters in Christ in the different places I have called home, including here in NYC, particularly as I left my hometown.
+As my small group friends began laying hands on me, I started praying. I began by thanking God for the community of believers He had blessed me with. I recalled Mark 10:29–30 and how faithfully He had provided me with a spiritual family of brothers and sisters in Christ in the different places I have called home, including here in NYC, especially given that I had left my hometown and, for the most part, my family behind.
 
 Shortly after, I felt something shift in my body. I began trembling, and then, quite suddenly, I found myself wailing and praying with such intensity in my friend's cozy living room, right in front of everyone. Just moments earlier, I had been praying quite steadily, but suddenly, I felt as though I was losing control of my body.
 
