@@ -12,7 +12,7 @@ Today, my Wednesday small group had our final meeting of the year. As we wrapped
 
 We prayed for two friends, one after the other. It crossed my mind that my birthday had actually been just yesterday, and that I would love prayer too. However, I felt a little uneasy bringing it up.
 
-But then I was reminded that asking for prayer takes humility. I wanted to choose this portion for myself, so after we finished praying for the second friend, I eventually asked the group if I could ask for prayer too.
+But then I was reminded that asking for prayer takes humility, and I thought perhaps I could use the opportunity to humble myself. So, after we finished praying for the second friend, I eventually asked the group if I could ask for prayer too.
 
 I shared with them that I had chosen not to celebrate my birthday yesterday because I felt called into a season of grieving. Rather than simply having them pray for me, I wanted to invite them to join me in praying over the things that had been weighing heavily on my heart.
 
