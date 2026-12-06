@@ -14,13 +14,13 @@ For some context, Korah, along with Dathan, Abiram, and 250 other men, rose up a
 
 Moses himself responded:
 
-"Is it too small a thing for you that the God of Israel has separated you from the congregation of Israel, to bring you near to himself, to do service in the tabernacle of the Lord and to stand before the congregation to minister to them, and that he has brought you near him, and all your brothers the sons of Levi with you? And would you seek the priesthood also?"
+> "Is it too small a thing for you that the God of Israel has separated you from the congregation of Israel, to bring you near to Himself, to do service in the Tabernacle of the Lord and to stand before the congregation to minister to them, and that He has brought you near Him, and all your brothers the sons of Levi with you? And would you seek the priesthood also?"
 
 You can read the entire chapter to find out exactly what happened, but here's a short spoiler: the earth literally opened its mouth and swallowed them alive. Their jealousy ultimately led to their own destruction.
 
 This account made me reflect on just how dangerous ministry can become when our eyes are no longer fixed on Jesus. It is easy to covet more power and higher positions, just as Korah and his followers did. Before we know it, we can find ourselves seeking the approval and praise of men rather than that of God Himself.
 
-It reminded me of my time serving on the worship team at my previous church in Baltimore. Before Sunday services, I would pray that the congregation would not see me, but rather see Jesus through me. I feel that I had a glimpse of just how tempting being on stage can be.
+It reminded me of my time serving on the worship team at my previous church in Baltimore. Before Sunday services, I would pray that I would get out of the way, so that the congregation would see not me, but Jesus alone. I feel that I had a glimpse of just how tempting being on stage can be.
 
 I was reminded of something Francis Chan shared in his sermon, *The Power of a Quiet Life*:
 
