@@ -8,7 +8,7 @@ series: []
 toc: false
 ---
 
-As I was meditating on the signs of the end of the age in Matthew 24, I noticed that Jesus repeatedly warns about false Christs and false prophets leading many astray. He mentions this three times throughout the chapter (verses 5, 11, and 24).
+As I was meditating on the signs of the end of the age in Matthew 24, I noticed that Jesus repeatedly warns about false christs and false prophets leading many astray. He mentions this three times throughout the chapter (verses 5, 11, and 24).
 
 **Verse 5:**
 > "For many will come in my name, saying, ‘I am the Christ,’ and they will lead many astray."
