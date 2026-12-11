@@ -1,6 +1,6 @@
 ---
 title: "Don't Wait for Favorable Conditions"
-date: 2026-12-10T19:32:21-05:00
+date: 2026-12-09T19:32:21-05:00
 summary: ""
 tags: []
 categories: []
