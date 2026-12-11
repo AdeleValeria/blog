@@ -17,7 +17,7 @@ As I was meditating on the signs of the end of the age in Matthew 24, I noticed 
 > "And many false prophets will arise and lead many astray."
 
 **Verse 24:**
-"> For false christs and false prophets will arise and perform great signs and wonders, so as to lead astray, if possible, even the elect."
+> "For false christs and false prophets will arise and perform great signs and wonders, so as to lead astray, if possible, even the elect."
 
 Verse 24, in particular, left me with a sobering thought. If these false Christs and false prophets are capable of performing supernatural signs and wonders, where might they be getting their power? Well, certainly not from God, but from the enemy. Scripture reminds us that the enemy can also work through signs and wonders to deceive. This reminds me that Satan is actively working to lead people, including Christians, away from the true Christ and the true gospel.
 
