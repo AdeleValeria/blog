@@ -1,6 +1,6 @@
 baseURL = "https://adelevaleria.com/"
 locale = "en"
-title = "Adele Valeria's Blog"
+title = "Notes from Adele"
 enableRobotsTXT = true
 enableGitInfo = false
 pagerSize = 5
