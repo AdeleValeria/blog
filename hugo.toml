@@ -14,7 +14,7 @@ pagerSize = 5
   email = "hello.adelev@gmail.com"
 
 [params]
-  description = "Hoping to share life updates here more regularly than on social media."
+  description = "Trying to write a little every day."
   keywords = ["blog"]
   ogImage = "/images/og-default.png"
   rssLimit = 20
