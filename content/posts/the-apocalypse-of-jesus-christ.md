@@ -8,7 +8,7 @@ series: []
 toc: false
 ---
 
-Today's sermon at Church of the City coincidentally tied in with the parables in Matthew 25 that I have been meditating on this week, so I would highly recommend giving it a listen!
+Today's sermon at Church of the City happened to touch on themes from Matthew 25, particularly the Parable of the Ten Virgins and the Parable of the Talents, which I have been meditating on this week. I would highly recommend giving it a listen!
 
 The sermon is titled *Preparing for the Apocalypse*.
 
