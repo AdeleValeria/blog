@@ -1,5 +1,5 @@
 ---
-title: "A Prophet Deception"
+title: "A Prophet's Deception"
 date: 2026-12-23T11:36:12-05:00
 summary: ""
 tags: []
